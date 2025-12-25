@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather App v2</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="weather-app">
+  <header>
+    <input id="city-input" placeholder="Search city..." />
+    <button id="search-btn">🔍</button>
+    <button id="theme-btn">🌙</button>
+  </header>
+
+  <p id="loading" class="loading">Loading weather...</p>
+  <p id="error" class="error"></p>
+
+  <section id="weather" class="hidden">
+    <h2 id="city"></h2>
+    <p id="date"></p>
+
+    <div class="main">
+      <img id="icon" />
+      <h1 id="temp"></h1>
+    </div>
+
+    <div class="details">
+      <span>💧 <b id="humidity"></b></span>
+      <span>💨 <b id="wind"></b></span>
+      <span>🌡️ <b id="feels"></b></span>
+    </div>
+  </section>
+
+  <section>
+    <h3>5-Day Forecast</h3>
+    <div id="forecast" class="forecast"></div>
+  </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

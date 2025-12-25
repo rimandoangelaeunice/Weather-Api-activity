@@ -1,0 +1,102 @@
+:root {
+  --bg: linear-gradient(135deg, #74ebd5, #9face6);
+  --card: rgba(255,255,255,.85);
+  --text: #2c3e50;
+}
+
+.dark {
+  --bg: linear-gradient(135deg, #232526, #414345);
+  --card: rgba(0,0,0,.6);
+  --text: #ecf0f1;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bg);
+  color: var(--text);
+  transition: .3s;
+}
+
+.weather-app {
+  width: 360px;
+  padding: 25px;
+  background: var(--card);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.2);
+}
+
+header {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main img {
+  width: 80px;
+}
+
+.details {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.forecast {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+}
+
+.forecast div {
+  min-width: 70px;
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(255,255,255,.4);
+  text-align: center;
+}
+
+.loading {
+  text-align: center;
+  animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+  50% { opacity: .4 }
+}
+
+.hidden {
+  display: none;
+}
+
+.error {
+  color: red;
+  text-align: center;
+}
